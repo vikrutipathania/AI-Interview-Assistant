@@ -1,0 +1,9 @@
+
+streamlit
+pandas
+SpeechRecognition
+torch
+gTTS
+PyPDF2
+reportlab
+sentence-transformers
